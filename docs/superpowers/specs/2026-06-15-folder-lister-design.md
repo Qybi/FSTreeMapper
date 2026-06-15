@@ -46,9 +46,9 @@ independently testable.
    item count to `progress_gui` via callback.
 3. Records collected into a list.
 4. `writer` builds the workbook from the records.
-5. Save beside the target folder as `<foldername>_listing_2026-06-15.xlsx`
-   (date = run date). Fallback to Desktop if the target location is not
-   writable.
+5. Save **beside the executable** (the exe's folder when frozen, else the
+   launching script's folder) as `<foldername>_listing_2026-06-15.xlsx`
+   (date = run date). Fallback to Desktop if that location is not writable.
 6. `progress_gui` shows "Done. Saved to <path>." plus any skipped-item count.
 
 ## Record / Columns

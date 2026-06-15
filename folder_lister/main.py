@@ -5,7 +5,7 @@ from .picker import pick_folder
 from .progress_gui import ProgressGUI
 from .scanner import scan
 from .writer import write_workbook
-from .paths import output_path, desktop_path
+from .paths import output_path, desktop_path, app_dir
 
 
 def run():
@@ -19,7 +19,7 @@ def run():
 
     def worker():
         records, skipped = scan(target, on_progress=gui.update)
-        out = output_path(target, today)
+        out = output_path(target, today, app_dir())
         try:
             write_workbook(records, out, skipped)
         except OSError:
